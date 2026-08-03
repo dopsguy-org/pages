@@ -1,0 +1,51 @@
+site_name: Pages
+site_description: Documentation site
+site_url: https://dopsguy-org.github.io/pages/
+repo_url: https://github.com/dopsguy-org/pages
+repo_name: dopsguy-org/pages
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - content.action.edit
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+  - git-revision-date-localized:
+      enable_creation_date: false
+
+nav:
+  - Home: index.md
+  - ARC:
+      - "1. Getting started":
+          - "1.0 Install Linux": ARC/getting-started/install-linux.md
+      - "2. Setting gpu":
+          - "2.0 Install": ARC/setting-gpu/install.md
+          - "2.1 Uninstall": ARC/setting-gpu/uninstall.md
